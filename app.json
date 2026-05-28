@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "terminos-condiciones1",
+    "slug": "terminos-condiciones1",
+    "scheme": "terminoscondiciones",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": ["expo-router"],
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
